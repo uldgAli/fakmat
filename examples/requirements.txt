@@ -1,0 +1,7 @@
+# Tested with Python 3.12 on Linux x86_64 (CPU).
+fast-plate-ocr[onnx]==1.1.0
+open-image-models==0.6.0
+onnxruntime==1.31.1
+opencv-python-headless==5.0.0.93
+numpy==2.5.4
+pyyaml>=6

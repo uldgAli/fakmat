@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="FAKMAT">
+  <rect x="3" y="12" width="58" height="40" rx="7" fill="#ffffff" stroke="#14181f" stroke-width="4"/>
+  <path d="M5 19a5 5 0 0 1 5-5H19V50H10a5 5 0 0 1-5-5Z" fill="#1f4fbf"/>
+  <path transform="translate(26.1 45.05) scale(0.8636)" fill="#14181f" d="M3.3 0.0V-30.227999999999998H26.488V-24.067999999999998H11.176V-17.555999999999997H24.639999999999997V-11.527999999999999H11.176V0.0Z"/>
+</svg>
